@@ -1,0 +1,6 @@
+pyspark
+nltk
+textblob
+pandas
+matplotlib
+jupyter

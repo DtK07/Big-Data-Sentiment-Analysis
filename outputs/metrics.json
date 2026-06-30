@@ -1,0 +1,12 @@
+{
+  "dataset_records": 1600000,
+  "negative_records": 800000,
+  "positive_records": 800000,
+  "missing_values": 0,
+  "model": "Multinomial Naive Bayes",
+  "feature_method": "TF-IDF using HashingTF and IDF",
+  "train_test_split": "80:20",
+  "random_seed": 42,
+  "accuracy": 0.7440,
+  "tweet_length_sentiment_correlation": -0.0373
+}

@@ -1,0 +1,3 @@
+sentiment,ids,day,date,time,user,tweet,cleaned_tweet
+0,1467810369,Monday,06/04/2009,22:19:45,_TheSpecialOne_,"@switchfoot http://twitpic.com/2y1zl - Awww, that's a bummer.","awww thats bummer"
+1,1467810672,Monday,06/04/2009,22:19:49,example_user,"I love this product, it works really well!","love product work really well"
